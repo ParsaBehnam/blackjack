@@ -1,5 +1,69 @@
 body {
+
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    background-image: url('./img/vecteezy_green-casino-poker-table-texture-game-background_24232274.jpg');
+    background-size: cover;
     box-sizing: border-box;
     margin: 0;
-    
+
+}
+
+main {
+
+    color: goldenrod;
+    font-size: 2rem;
+}
+
+.poppins-regular {
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.poppins-bold-italic {
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+#hero-logo {
+
+    color: goldenrod;
+    font-size: 5rem;
+    font-weight: 700;
+    font-style: italic;
+    text-shadow: 2px 2px 5px #000000;
+    margin-top: 120px; 
+}
+
+#hero-text {
+
+    color: beige;
+    font-size: 2.5rem;
+    font-weight: 400;
+    text-shadow: 0 0 5px #000000;
+}
+
+#player-el {
+
+    color: beige;
+    font-size: 1.5rem;
+}
+
+.button {
+
+    font-size: 1rem;
+    font-weight: 700;
+    background: goldenrod ;
+    color: #007200;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 16px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
 }
